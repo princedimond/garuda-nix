@@ -30,6 +30,11 @@
       fsType = "ext4";
     };
 
+    fileSystems."/external" =
+    { device = "/dev/disk/by-uuid/45586465-073e-4439-a3c1-f6e8bbcf99ce";
+      fsType = "btrfs";
+    };
+
   boot.initrd.luks.devices."luks-0c26dd53-4b6c-425e-8a75-5691d5273293".device = "/dev/disk/by-uuid/0c26dd53-4b6c-425e-8a75-5691d5273293";
 
   swapDevices = [ ];

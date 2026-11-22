@@ -74,7 +74,9 @@
     yed
     affine
     anytype
+    anytype-heart
     siyuan
+    trilium-desktop
     #logseq
     joplin-desktop
     kdePackages.marknote
@@ -115,7 +117,7 @@
     #kdePackages.kdenlive
     krita
     davinci-resolve
-    handbrake
+    #handbrake
     devede
     cheese
     kooha
@@ -161,6 +163,7 @@
     protonup-ng
     protonup-qt
     star-citizen
+    linux-wallpaperengine
     #inputs.nix-citizen.packages.${system}.rsi-launcher
   ];
 
