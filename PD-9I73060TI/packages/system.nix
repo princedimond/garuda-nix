@@ -105,6 +105,7 @@
 
   # Media and graphics
   media = with pkgs; [
+    exiftool
     gthumb
     imagemagick
     graphicsmagick-imagemagick-compat

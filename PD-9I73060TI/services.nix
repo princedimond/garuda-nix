@@ -37,6 +37,8 @@ in
         "com.github.tchx84.Flatseal"
         "io.github.subhra74.Muon"
         "com.orcaslicer.OrcaSlicer"
+        "org.triliumnotes.Trilium"
+        "io.github.hvdwofl.jExiftoolgui"
       ];
     };
 
@@ -131,8 +133,10 @@ in
         flatpak install -y com.obsproject.Studio
         flatpak install -y com.github.tchx84.Flatseal
         flatpak install -y com.orcaslicer.OrcaSlicer
+        flatpak install -y org.triliumnotes.Trilium
+        flatpak install -y io.github.hvdwofl.jExiftoolgui
         #flatpak install -y ./OrcaSlicer-Linux-flatpak_V2.3.1_x86_64.flatpak
-        flatpak install -7 io.github.subhra74.Muon
+        #flatpak install -y io.github.subhra74.Muon
       '';
     };
     /*
